@@ -33,3 +33,6 @@ export const DEPARTAMENTOS = [
   "Tacuarembó",
   "Treinta y Tres",
 ] as const;
+
+// WhatsApp de contacto de la plataforma (formato local UY).
+export const WHATSAPP_CONTACTO = "094638612";
